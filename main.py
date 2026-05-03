@@ -10,8 +10,6 @@ ROOT = Path(__file__).resolve().parent
 EXPERIMENTS_DIR = ROOT / "experiments"
 
 
-# 这里按照你现在的真实实验目录来写。
-# 如果某个实验目录里不是 main.py，而是其他入口文件，就改 entry。
 EXPERIMENTS = [
     {
         "id": "exp0",
