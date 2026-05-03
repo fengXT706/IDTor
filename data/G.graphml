@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="U0">
+      <data key="d0">U</data>
+    </node>
+    <node id="U1">
+      <data key="d0">U</data>
+    </node>
+    <node id="U2">
+      <data key="d0">U</data>
+    </node>
+    <node id="U3">
+      <data key="d0">U</data>
+    </node>
+    <node id="U4">
+      <data key="d0">U</data>
+    </node>
+    <node id="U5">
+      <data key="d0">U</data>
+    </node>
+    <node id="U6">
+      <data key="d0">U</data>
+    </node>
+    <node id="U7">
+      <data key="d0">U</data>
+    </node>
+    <node id="U8">
+      <data key="d0">U</data>
+    </node>
+    <node id="U9">
+      <data key="d0">U</data>
+    </node>
+    <node id="S0">
+      <data key="d0">S</data>
+    </node>
+    <node id="S1">
+      <data key="d0">S</data>
+    </node>
+    <node id="S2">
+      <data key="d0">S</data>
+    </node>
+    <node id="S3">
+      <data key="d0">S</data>
+    </node>
+    <edge source="U0" target="S3" />
+    <edge source="U0" target="S2" />
+    <edge source="U0" target="U3" />
+    <edge source="U0" target="U6" />
+    <edge source="U0" target="U9" />
+    <edge source="U1" target="S0" />
+    <edge source="U1" target="S2" />
+    <edge source="U1" target="S1" />
+    <edge source="U1" target="U6" />
+    <edge source="U1" target="U4" />
+    <edge source="U1" target="U2" />
+    <edge source="U1" target="U5" />
+    <edge source="U2" target="S0" />
+    <edge source="U2" target="U6" />
+    <edge source="U3" target="S0" />
+    <edge source="U3" target="S3" />
+    <edge source="U3" target="U8" />
+    <edge source="U3" target="U9" />
+    <edge source="U3" target="U7" />
+    <edge source="U4" target="U5" />
+    <edge source="U4" target="U8" />
+    <edge source="U4" target="U7" />
+    <edge source="U4" target="U6" />
+    <edge source="U5" target="S3" />
+    <edge source="U5" target="U8" />
+    <edge source="U5" target="U6" />
+    <edge source="U5" target="U7" />
+    <edge source="U5" target="U9" />
+    <edge source="U6" target="S2" />
+    <edge source="U6" target="S1" />
+    <edge source="U7" target="S2" />
+    <edge source="U7" target="U8" />
+    <edge source="U8" target="S3" />
+    <edge source="U8" target="S1" />
+    <edge source="U8" target="U9" />
+    <edge source="U9" target="S2" />
+  </graph>
+</graphml>

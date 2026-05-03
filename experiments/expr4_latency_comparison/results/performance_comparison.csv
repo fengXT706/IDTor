@@ -1,0 +1,5 @@
+System,ID Resolution Latency (ms),Circuit Est. Time (s),Throughput (Mbps),Success Rate
+Tor,0.0,0.85,19.1,95.10%
+I2P,200.00000000000003,1.20,11.6,100.00%
+CloudNet,0.0,0.32,19.5,100.00%
+IDTor,22.81512030475207,0.64,19.4,100.00%

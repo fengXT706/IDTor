@@ -1,0 +1,27 @@
+seed: 42
+runs: 30
+
+network:
+  num_relays: 6000
+  s_relay_ratio: 0.20
+  num_s_relays: 1200
+  num_directory_servers: 10
+
+idtor:
+  id_pool_size: 400
+  adversary_accessible_ids: 20
+  mapping_refresh_window: 80
+  s_relay_online_probability: 0.50
+
+adversary:
+  coalition_sizes: [1, 10, 100]
+  circuit_budgets: [500, 1000, 2000, 5000, 10000]
+
+latency:
+  tor_circuit_time: 0.64
+  i2p_circuit_time: 1.19
+  idtor_resolution_latency_ms: 237.03
+  idtor_circuit_time: 0.89
+
+output:
+  dir: results/expected

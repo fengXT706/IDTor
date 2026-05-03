@@ -1,0 +1,25 @@
+﻿panel,setting,N,median,lo_2p5,hi_97p5
+overall,10 directory servers,500,14.1,12.9725,15.5275
+overall,10 directory servers,1000,28.3,26.6,29.855
+overall,10 directory servers,2000,56.55,54.245,59.792500000000004
+overall,10 directory servers,4000,112.9,108.7725,118.4375
+overall,20 directory servers,500,14.3,13.1,15.9
+overall,20 directory servers,1000,28.2,26.445,30.282500000000002
+overall,20 directory servers,2000,56.6,54.2725,59.3275
+overall,20 directory servers,4000,113.35,109.6175,117.86500000000001
+overall,30 directory servers,500,14.5,13.3,15.9
+overall,30 directory servers,1000,28.6,27.2725,30.4
+overall,30 directory servers,2000,56.9,54.5175,59.2
+overall,30 directory servers,4000,113.8,110.19,117.355
+S,10 directory servers,500,42.95,26.77,60.677500000000016
+S,10 directory servers,1000,87.45,68.9075,122.7475
+S,10 directory servers,2000,176.2,143.105,218.1825
+S,10 directory servers,4000,356.0,298.74,401.71500000000003
+S,20 directory servers,500,44.849999999999994,28.435000000000002,65.8275
+S,20 directory servers,1000,88.95,65.6025,115.51
+S,20 directory servers,2000,181.10000000000002,144.4225,213.58
+S,20 directory servers,4000,357.8,306.2425,414.135
+S,30 directory servers,500,43.55,27.9175,63.455
+S,30 directory servers,1000,92.25,61.39,118.66750000000002
+S,30 directory servers,2000,179.85000000000002,144.6875,222.58750000000003
+S,30 directory servers,4000,359.79999999999995,311.19,404.3475
